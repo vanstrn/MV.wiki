@@ -19,6 +19,11 @@
 | Trial 5 | 0   | 0   | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0       |
 | Mean    | 0   | 0   | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0       |
 
+Hyperparameters:
+- Epochs - 50 (AUC measurement taken after training epoch)
+- Optimizer - Adam (Learning Rate: 0.0001)
+- Batch Size - 64
+- Latent Size - 64
 ## VAE
 | Holdout | 0   | 1   | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | Average |
 | :---:   | :-: | :-: |:-: |:-: |:-: |:-: |:-: |:-: |:-: |:-: | :-:     |
@@ -29,6 +34,11 @@
 | Trial 5 | 0   | 0   | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0       |
 | Mean    | 0   | 0   | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0       |
 
+Hyperparameters:
+- Epochs - 50 (AUC measurement taken after training epoch)
+- Optimizer - Adam (Learning Rate: 0.0001)
+- Batch Size - 64
+- Latent Size - 64
 ## Ganomaly
 | Holdout | 0   | 1   | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | Average |
 | :---:   | :-: | :-: |:-: |:-: |:-: |:-: |:-: |:-: |:-: |:-: | :-:     |
