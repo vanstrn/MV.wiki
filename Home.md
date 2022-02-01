@@ -14,7 +14,7 @@ AnoGAN
 fAnoGAN
 
 ## Anomaly Detection Results
-MNIST Digits Results [Full Results]
+MNIST Digits Results [[Full Results](https://github.com/vanstrn/MV/wiki/MNIST-Digits-Full-Results)]
 | Holdout | 0   | 1   | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  |
 | :---:   | :-: | :-: |:-: |:-: |:-: |:-: |:-: |:-: |:-: |:-: |
 | AE      | 0   | 0   | 0  | 0  | 0  | 0  | 0  | 0  | 0  | 0  |
